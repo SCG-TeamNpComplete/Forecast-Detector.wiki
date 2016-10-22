@@ -3,7 +3,7 @@
 
 **Storm Detector URL:** http://ec2-35-161-48-143.us-west-2.compute.amazonaws.com:9999/SG_MICROSERVICE_STORMDETECTOR/gateway/StormDetection/get
 
-Upon hitting the Storm Detector's end point, XML message will displayed as output. Storm Detector invokes the Storm Cluster.(https://github.com/SCG-TeamNpComplete/Storm-Cluster)
+Upon hitting the Storm Detector's end point, XML message will displayed as output. Storm Detector invokes the Storm Cluster.(https://github.com/SCG-TeamNpComplete/Storm-Clustering)
 
 ##Docker
 
