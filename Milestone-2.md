@@ -4,11 +4,17 @@
 Forecast Detector based on the KML received as input decides whether the forecast needs to run. If Forecast Detector detects need to run forecast, then it invokes the Forecast Microservice's API(https://github.com/SCG-TeamNpComplete/Forecast) else forecast will not be run.
 
 **Forecast Detector API:** http://ec2-35-161-48-143.us-west-2.compute.amazonaws.com:65000/forecast_decision/json
+
 **HTTP Method:** POST
+
 **Request Parameters**
+
 *userId: ID of the user logged in*
+
 *reqID: request ID*
+
 *text: KML content. Based on the KML content, Forecast Detector decides whether to invoke Forecast service*
+
 
 **Example Request Body**
 ````
@@ -16,7 +22,8 @@ Forecast Detector based on the KML received as input decides whether the forecas
        "userId":"tajjjjnmay",
        "reqId":200,
        "text":"<?xml version="1.0" encoding="UTF-8"?>",
-    }````
+    }
+````
 
 **Response**
 1. If Forecast Detector decides to run to Forecast and Forecast microservice returns success message.
