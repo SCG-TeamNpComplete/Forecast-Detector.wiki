@@ -81,4 +81,8 @@ For milestone 2, Forecast Detector is running inside Docker container.
 ##Capacity Test
 * We used Apache JMeter to run the capacity Tests. We tried to overwhelm the system by running multiple threads in burst mode. The test results with thread count, error percentage and throughput can be found below:
 
-![TestResult](https://github.com/SoumyaAchar/Integration/blob/master/SD.png?raw=true)
+![TestResult](https://github.com/SoumyaAchar/Integration/blob/master/Selection_050.png.png?raw=true)
+![TestResult](https://github.com/SoumyaAchar/Integration/blob/master/Selection_051.png.png?raw=true)
+
+![TestResult](https://github.com/SoumyaAchar/Integration/blob/master/Selection_052.png.png?raw=true)
+![TestResult](https://github.com/SoumyaAchar/Integration/blob/master/Selection_053.png.png?raw=true)
